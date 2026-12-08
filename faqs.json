@@ -1,0 +1,102 @@
+[
+  {
+    "question": "How can I track my order?",
+    "answer": "Go to My Orders in your account and click Track Order. You will also get a tracking link by email and SMS once your order ships.",
+    "keywords": "where is my order order status track tracking parcel package shipped"
+  },
+  {
+    "question": "How long does delivery take?",
+    "answer": "Standard delivery takes 3-7 business days. Express delivery takes 1-2 business days in major cities.",
+    "keywords": "how many days deliver arrive reach time"
+  },
+  {
+    "question": "What are the shipping charges?",
+    "answer": "Shipping is free on orders above Rs. 499. For smaller orders, a flat fee of Rs. 49 applies.",
+    "keywords": "delivery fee postage cost free shipping"
+  },
+  {
+    "question": "Can I cancel my order?",
+    "answer": "Yes, you can cancel from My Orders before the order is shipped. After shipping, you can refuse delivery or request a return.",
+    "keywords": "cancel stop purchase"
+  },
+  {
+    "question": "What is your return policy?",
+    "answer": "You can return most items within 10 days of delivery if they are unused and in original packaging.",
+    "keywords": "return policy exchange send back days"
+  },
+  {
+    "question": "How do I return a product?",
+    "answer": "Open My Orders, select the item, click Return, choose a reason and schedule a pickup. We will collect it from your address.",
+    "keywords": "send back item return process pickup"
+  },
+  {
+    "question": "When will I get my refund?",
+    "answer": "Refunds are processed within 5-7 business days after we receive the returned item. UPI and card refunds go to the original payment method.",
+    "keywords": "refund refund money money back amount credited reimbursement"
+  },
+  {
+    "question": "Which payment methods do you accept?",
+    "answer": "We accept UPI, credit and debit cards, net banking, wallets and Cash on Delivery.",
+    "keywords": "pay payment mode upi card netbanking wallet"
+  },
+  {
+    "question": "Is Cash on Delivery available?",
+    "answer": "Yes, Cash on Delivery is available for orders up to Rs. 5,000 in most pin codes.",
+    "keywords": "cash cod pay on delivery"
+  },
+  {
+    "question": "My payment failed but money was deducted. What should I do?",
+    "answer": "Do not worry. The deducted amount is automatically refunded to your account within 3-5 business days. If not, contact support with your transaction ID.",
+    "keywords": "payment failed transaction deducted charged debited"
+  },
+  {
+    "question": "How do I create an account?",
+    "answer": "Click Sign Up at the top right, enter your name, email and phone number, and verify the OTP sent to you.",
+    "keywords": "register sign up new account join"
+  },
+  {
+    "question": "I forgot my password. How can I reset it?",
+    "answer": "Click Forgot Password on the login page, enter your registered email or phone number and follow the link or OTP to set a new password.",
+    "keywords": "forgot reset password login unable"
+  },
+  {
+    "question": "How do I change my delivery address?",
+    "answer": "You can edit the address from My Orders before the order is shipped. For future orders, update it in Account Settings > Addresses.",
+    "keywords": "change edit update address location"
+  },
+  {
+    "question": "Do you offer international shipping?",
+    "answer": "Currently we deliver only within India. International shipping will be available soon.",
+    "keywords": "abroad overseas outside country international ship world"
+  },
+  {
+    "question": "How can I apply a discount coupon?",
+    "answer": "Enter the coupon code in the Apply Coupon box on the cart or payment page and click Apply. The discount will show in your order summary.",
+    "keywords": "coupon promo code discount offer voucher"
+  },
+  {
+    "question": "Do products come with a warranty?",
+    "answer": "Electronics come with a manufacturer warranty mentioned on the product page. Keep your invoice for warranty claims.",
+    "keywords": "warranty guarantee repair"
+  },
+  {
+    "question": "I received a damaged or wrong product. What now?",
+    "answer": "We are sorry about that. Report it within 48 hours from My Orders > Report Issue with photos, and we will arrange a free replacement or refund.",
+    "keywords": "damaged broken wrong defective item received replacement"
+  },
+  {
+    "question": "How can I contact customer support?",
+    "answer": "You can reach us 24x7 through chat on our website, by email at support@shopeasy.example or by calling 1800-000-000 between 9 AM and 9 PM.",
+    "keywords": "contact support help phone email call agent complaint talk speak someone human"
+  },
+  {
+    "question": "Is my personal information safe?",
+    "answer": "Yes. We use encryption and never share your personal or payment details with third parties without your consent.",
+    "keywords": "privacy secure safe data security"
+  },
+  {
+    "question": "How do I unsubscribe from promotional emails?",
+    "answer": "Click Unsubscribe at the bottom of any promotional email or turn off notifications in Account Settings > Preferences.",
+    "keywords": "unsubscribe stop emails newsletter notifications spam"
+  }
+]
